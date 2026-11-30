@@ -37,8 +37,6 @@
 
 * missing headers for some requests ([#4](https://github.com/sassoftware/postgrest-client/issues/4)) ([351c9d7](https://github.com/sassoftware/postgrest-client/commit/351c9d7f17a607133e494f6b6bad2dda36f81421))
 
-## 0.6.0 (2024-01-18)
-
 ## 0.6.0 (2024-01-12)
 
 - fix: projects with moduleResolution: "node" could not find types (#68)
